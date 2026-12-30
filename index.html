@@ -253,7 +253,7 @@ nav .lg_ .pal-s{padding:0!important;background:none!important}
 .sgm{display:flex;gap:4px;padding:4px;border-radius:16px;background:var(--sur);flex:2.4}.sgm button{flex:1 1 auto;min-height:44px;border:0;border-radius:13px;background:none;font-weight:700;white-space:nowrap;padding:0 7px}.sgm small{font-weight:600}.nx .sgm+.btn{padding-inline:10px;flex:1;white-space:nowrap}.sgm button[aria-pressed=true]{background:var(--bg);color:var(--ct);box-shadow:0 2px 0 var(--dp)}
 .nx .two{flex-wrap:wrap}.lsp{flex:1 1 100%;display:flex;align-items:center;gap:8px}.lsp .btn{flex:1;white-space:nowrap}.ib2{min-width:50px;min-height:48px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-weight:700}.lst{font-variant-numeric:tabular-nums;font-size:.88rem;white-space:nowrap}
 .nx .btn:disabled{opacity:.75}
-.wrap.iet{padding-bottom:180px}.pl{color:var(--ct);font-size:1.15em;margin-right:4px}
+#st{padding-bottom:calc(var(--nxh,130px) + 28px)}#st.iet{padding-bottom:calc(var(--nxh,130px) + 92px)}.pl{color:var(--ct);font-size:1.15em;margin-right:4px}
 .tw[data-v=t] .qs,.tw[data-v=q] .pas{display:none}
 .plan{display:block;width:100%;max-width:460px;margin:14px auto 4px}.plan rect{fill:var(--bg);stroke:var(--ink);stroke-width:1.6}.plan .P{fill:var(--cs)}.plan .C{fill:var(--sur);stroke:none}.plan text{fill:var(--ink);font:700 15px Nunito,sans-serif;text-anchor:middle}.plan .L{font-size:21px;font-weight:800;fill:var(--ct)}.plan .s{font-size:12.500px}.plan .A{fill:none;stroke:var(--ink);stroke-width:2.500;stroke-linecap:round}
 .kr{padding:6px 0;margin:0}.kr .bar{flex:0 0 34%}.kr>b{min-width:3em;text-align:right}
@@ -310,9 +310,9 @@ details.more{padding:6px 14px!important}details.more>summary{min-height:48px;fon
 .pov{position:fixed;inset:0;z-index:20;background:rgba(40,36,20,.45);display:flex;align-items:flex-end;justify-content:center}.pbx{width:100%;max-width:560px;max-height:82vh;overflow:auto;background:var(--bg);border-radius:28px 28px 0 0;padding:18px 16px calc(22px + env(safe-area-inset-bottom,0px))}.pbx h2{margin:0}
 .pgr{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:8px}.pgr button{position:relative;min-height:46px;border:2px solid var(--line);border-radius:13px;background:var(--sur);font-weight:700;padding:0;font-size:.95rem}.pgr .dn{background:#c9ead7;color:#1e4a30;border-color:#7cb793}.pgr .fl::after{content:"";position:absolute;top:-5px;right:-5px;width:15px;height:15px;border-radius:50%;background:#e8862a;border:2px solid var(--bg)}
 .qg .qn{cursor:pointer;padding:6px 4px;margin:-6px -4px}.qg .qn.fl{background:#e8862a;color:#2f1a05;border-radius:9px;padding:3px 7px;margin:0}.hit{outline:3px solid var(--ct);outline-offset:5px;border-radius:12px}
-.iet .qs,.iet:not(:has(.tw)){padding-bottom:70px}.gsc{position:relative}.gcx{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:2.500px solid #4a4030;background:#fffdf4;color:#2f2a20;font-size:1.5rem;line-height:1;font-weight:800;z-index:2}.gsp{padding-right:46px}
+.gsc{position:relative}.gcx{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:2.500px solid #4a4030;background:#fffdf4;color:#2f2a20;font-size:1.5rem;line-height:1;font-weight:800;z-index:2}.gsp{padding-right:46px}
 @media(min-width:1000px){.qpb{left:calc(50% + 24px);bottom:92px}.iet:not(:has(.tw)) .qpb{left:24px}.pov{align-items:center}.pbx{border-radius:28px}}
-.qpb.up{left:auto;right:14px;bottom:calc(146px + env(safe-area-inset-bottom,0px))}
+.qpb.up{left:auto;right:14px;bottom:calc(var(--nxh,130px) + 16px)}
 
 /* linh vật mới là ảnh */
 .pal-s{position:relative;display:block}.pal-s img{display:block;width:100%;height:auto}.pal-s .zz{position:absolute;right:-2%;top:-4%;width:24%}.pal-s.ngu .zz path{animation:zz 2.4s infinite}
@@ -1684,9 +1684,11 @@ function open_(k,i){const s=build(k);if(!s){go('homnay');return}hush();killRec()
 const preVo=k=>{const x=/^iels-(\w+)$/.exec(k);if(x&&S.set.vai)(loadVo.p||Promise.resolve()).then(()=>{const n=pad(IEL.s.findIndex(t=>t.id==x[1])+1);for(const p of['j'+n,'i'+n])if(PL[p])pack(p).catch(()=>{})});const m=/^(zh|en)(\d+)$/.exec(k);if(!m||!S.set.vai)return;const n=m[1]=='zh'?(lesOf(+m[2]).w<=LW?lesOf(+m[2]).les:0):enL(+m[2]),p=(m[1]=='zh'?'h':'a')+pad(Math.ceil(n/2));if(n)(loadVo.p||Promise.resolve()).then(()=>{if(PL[p])pack(p).catch(()=>{})})};
 function drawSes(){SV={};apply();if(SES.i==0||!drawSes.k||drawSes.k!=SES.k){drawSes.k=SES.k;preVo(SES.k)}const s=SES,st=s.st[s.i],l=st.l||s.l;document.body.classList.add('insess');
  $('#app').innerHTML=`<div data-l="${l}"><div class="sb"><div class="r"><button data-a="quit" aria-label="Thoát phiên học"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">${IC.x}</svg></button><div class="t">${esc(st.t)}<small>${esc(s.t.split(':')[0])} · <span id="tm">0:00</span> / ${st.m} phút</small></div>${l=='zh'?`<button class="chip" data-a="tg" data-k="pin" aria-pressed="${!!S.set.pin}" title="Chỉ đổi trong bước này">Pinyin</button>`:''}<button class="chip" data-a="tg" data-k="vi" aria-pressed="${!!S.set.vi}">Nghĩa</button></div><div class="seg" aria-hidden="true">${s.st.map((_,i)=>`<i class="${i<=s.i?'d':''}"></i>`).join('')}</div></div>
- <div class="wrap" id="st"></div><div class="nx"><div id="nx"></div></div></div>`;
+ <div class="wrap" id="st"></div><div class="nx"><div id="nx"></div></div></div>`;nxFit();
  STEP0=Date.now();clearInterval(TICK);TICK=setInterval(()=>{const e=$('#tm');if(!e){clearInterval(TICK);return}const t=(Date.now()-STEP0)/1000|0;e.textContent=(t/60|0)+':'+pad(t%60)},1000);
  nextHook=null;nx();window.scrollTo(0,0);st.f($('#st'));bkForm($('#st'))}
+/* chừa đáy trang đúng bằng chiều cao thật của thanh nút, để câu cuối không bị che */
+let NXO;function nxFit(){const b=$('.nx'),f=()=>{if(b.offsetHeight)document.documentElement.style.setProperty('--nxh',b.offsetHeight+'px')};if(NXO)NXO.disconnect();if(window.ResizeObserver){NXO=new ResizeObserver(f);NXO.observe(b)}f()}
 function nx(label,on=true,extra=''){const last=SES.i==SES.st.length-1;$('#nx').innerHTML=extra+`<button class="btn ${/^(Bỏ qua|Dừng)/.test(label||'')?'o':''}" data-a="next" id="bn" ${on?'':'disabled'}>${label||(last?'Hoàn thành':'Bước tiếp')}</button>`}
 function bank(){const l=SES.st[SES.i].l||SES.l,mn=Math.min(SES.st[SES.i].m*1.5,(Date.now()-STEP0)/6e4);lg().m[l]=Math.round((lg().m[l]+mn)*10)/10;STEP0=Date.now()}
 /* đang làm dở mà chạm nhầm nút Bỏ qua thì hỏi lại một lần */
