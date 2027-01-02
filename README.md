@@ -1,6 +1,6 @@
 # Song ngữ Anh Trung
 
-Trang học tiếng Trung (theo thứ tự giáo trình New HSK 1 đến 4 quyển thượng) và tiếng Anh (B1 đến C1, IELTS) cho người Việt. Chạy hoàn toàn trong trình duyệt, tiến độ lưu trên máy người học.
+Trang học tiếng Trung (theo thứ tự giáo trình New HSK 1 đến 4) và tiếng Anh (A2 đến C1, IELTS) cho người Việt. Chạy hoàn toàn trong trình duyệt, tiến độ lưu trên máy người học.
 
 ## Nguồn và giấy phép
 
@@ -8,4 +8,5 @@ Trang học tiếng Trung (theo thứ tự giáo trình New HSK 1 đến 4 quy�
 - Giọng đọc từ và câu: Kokoro (Apache 2.0). Âm tiết lẻ: bản ghi giọng người thuộc phạm vi công cộng.
 - Soát chính tả, ngữ pháp: Harper (Apache 2.0), chạy trên máy người học.
 - Nét chữ: Hanzi Writer (MIT), dữ liệu Make Me a Hanzi (Arphic Public License).
-- Phông chữ: Be Vietnam Pro, Noto Sans (SIL OFL).
+- Từ điển Anh Việt: English-Vietnamese Dictionary (CC BY-SA 4.0), đã rút gọn.
+- Phông chữ: Nunito, Baloo 2, Noto Sans (SIL OFL).
